@@ -1,3 +1,3 @@
-//public record Eggs(string[] egg_groups);
+public record EggGroup(string name);
 
-public record PokeResponse(string[] egg_groups);
+public record PokeResponse(EggGroup[] egg_groups);

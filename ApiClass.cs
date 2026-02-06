@@ -10,8 +10,8 @@ public class PokeApi
         var response = await client.GetAsync(url);
 
         string content = await response.Content.ReadAsStringAsync();
-        var eggGroup = JsonSerializer.Deserialize<PokeResponse>(content);
+        var responsedata = JsonSerializer.Deserialize<PokeResponse>(content);
 
-        return eggGroup;
+        return responsedata;
     }
 }
